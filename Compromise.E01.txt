@@ -1,0 +1,46 @@
+﻿Created By Exterro® FTK® Imager 8.2.0.26 
+
+Case Information: 
+Acquired using: ADI8.2.0.26
+Case Number:  
+Evidence Number:  
+Unique Description: 
+Examiner:  
+Notes:  
+
+--------------------------------------------------------------
+
+Information for C:\Users\DELL\Downloads\Compromise:
+
+Physical Evidentiary Item (Source) Information:
+[Device Info]
+ Source Type: Physical
+[Drive Geometry]
+ Cylinders: 12
+ Tracks per Cylinder: 255
+ Sectors per Track: 63
+ Bytes per Sector: 512
+ Sector Count: 204,800
+[Physical Drive Information]
+ Drive Model: Microsoft Virtual Disk
+ Drive Interface Type: SCSI
+ Removable drive: False
+ Source data size: 100 MB
+ Sector count:    204800
+[Computed Hashes]
+ MD5 checksum:    e0d477024048b2e27df103f53d9a0f1f
+ SHA1 checksum:   138e08db92ae711bf11ccff76bcdcec174861b98
+
+Image Information:
+ Acquisition started:   Tue Dec  2 20:04:41 2025
+ Acquisition finished:  Tue Dec  2 20:04:41 2025
+ Segment list:
+  C:\Users\DELL\Downloads\Compromise.E01
+ COMPUTED HASH :  e0d477024048b2e27df103f53d9a0f1f
+ COMPUTED HASH :  138e08db92ae711bf11ccff76bcdcec174861b98
+
+Image Verification Results:
+ Verification started:  Tue Dec  2 20:04:41 2025
+ Verification finished: Tue Dec  2 20:04:42 2025
+ MD5 checksum:    e0d477024048b2e27df103f53d9a0f1f : verified
+ SHA1 checksum:   138e08db92ae711bf11ccff76bcdcec174861b98 : verified
